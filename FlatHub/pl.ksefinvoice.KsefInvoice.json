@@ -29,8 +29,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/JDyszczynski/pl.ksefinvoice.app/releases/download/v1.0.50/KsefInvoice-1.0.50.tar.gz",
-                    "sha256": "ab4d3f99cf2e1ad2a452cdde813270a4adc99417b2140716bfecd980e70d16c9",
+                    "url": "https://github.com/JDyszczynski/pl.ksefinvoice.app/releases/download/v1.0.51/KsefInvoice-1.0.51.tar.gz",
+                    "sha256": "e76bb6fc7a6cedf2335ce734460c69ea724986c85acc47857ed2927841ccd61e",
                     "strip-components": 1
                 },
                 {
