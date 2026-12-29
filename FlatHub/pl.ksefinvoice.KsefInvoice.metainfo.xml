@@ -109,14 +109,13 @@
   <url type="donation">https://buycoffee.to/jarekd</url>
   <content_rating type="oars-1.1" />
   <releases>
-    <release version="1.0.54" date="2026-12-23">
+    <release version="1.0.54" date="2027-12-29">
       <description>
         <ul>
-          <li>Korekty KSeF (<code>KOR</code>, <code>KOR_ROZ</code>, <code>KOR_ZAL</code>): Dla <code>KOR</code> i <code>KOR_ROZ</code> wiersze stanu „przed” mają ujemne <code>P_11</code>, a podsumowania i <code>DoRozliczenia</code> przedstawiają różnicę „po − przed”. Sparowano numery wierszy obu stanów; instrukcję korekt uzupełniono o odrębne zasady dla korekt zaliczek <code>KOR_ZAL</code>.</li>
-          <li>Ewidencje i JPK (korekty): Dostosowano odczyt podpisanych wartości wierszy korekt, zachowując obsługę starszych XML z dodatnim <code>P_11</code> dla stanu „przed”. JPK_V7 uwzględnia deltę z XML również dla <code>KOR_ROZ</code>.</li>
-          <li>JPK_V7 (sumy deklaracji): Pola P_37, P_38 i P_48 są sumowane z kwot zaokrąglonych do pełnych złotych w poszczególnych pozycjach deklaracji. Zaokrąglanie stosuje regułę podatkową od 50 groszy, również dla korekt ujemnych.</li>
-          <li>JPK_V7 i Rozrachunki (nadwyżka VAT): Przed wygenerowaniem deklaracji miesięcznej lub kwartalnej można potwierdzić i zmienić P_39. Program proponuje P_62 z ostatniego wygenerowanego JPK za poprzedni okres i zapisuje wyniki deklaracji; wygenerowanie nie oznacza złożenia. P_39 jest uwzględniane w P_48, P_51 i nadwyżce do przeniesienia oraz w propozycji VAT do Rozrachunków. Korekta wcześniejszego okresu nie zmienia automatycznie późniejszych deklaracji ani istniejących rozrachunków. Zwrot VAT wymaga osobnego rozliczenia.</li>
-          <li>Faktury zakupu (korekty, automatyzacja wyliczeń): Gdy XML zawiera wartość netto i rozpoznawalną stawkę VAT, ale nie zawiera brutto, VAT pozycji jest wyliczany i zaokrąglany do grosza. Przy braku jednoznacznej stawki nadal wymagane jest ręczne podanie kwoty VAT.</li>
+          <li>KSeF (uwierzytelnianie, nowe wytyczne): Pobieranie statusu uwierzytelniania korzysta z rewizji <code>GET /auth/rev2/{referenceNumber}</code> zamiast operacji wycofywanej 15.06.2027. Zaktualizowano również wywołania w pomocniczym skrypcie certyfikatowym.</li>
+          <li>Rozrachunki (obsługa zbiorczego identyfikatora płatności KSeF, na podstawie https://ksef.podatki.gov.pl/identyfikator-zbiorczy/): Tytuł przelewu dla pojedynczej faktury zawiera jej numer KSeF zamiast numeru dokumentu. Akcje z menu kontekstowego i kolumny działają na zaznaczonych rozrachunkach jednego kontrahenta, uwzględniając korekty i dołączając faktury korygowane jako osobne pozycje.</li>
+          <li>Możliwość pobrania identyfikatora możliwe z poziomu menu modułu rozrachunków oraz z poziomu okna informacji o płatności po zaznaczeniu kilku pozycji dokumentów jednego kontrahenta.</li>
+          <li>Możliwość rozliczania płatności na podstawie identyfikatora dodano w głównym oknie modułu rozrachunków.</li>
         </ul>
       </description>
     </release>
